@@ -18,10 +18,10 @@ __pycache__/
 
 # Keep only the curated public product evidence in version control.
 evidence/*.png
-!evidence/phase5-final-unfiltered-restored.png
-!evidence/phase5-wave03-overview-validation.png
-!evidence/phase5-exception-details-legacy-removed-sorted.png
-!evidence/phase6-eval-case10-wave-priority.png
+!evidence/migration-overview-all-waves.png
+!evidence/migration-overview-wave03.png
+!evidence/exception-details-by-affected-value.png
+!evidence/process-copilot-investigation-priority.png
 
 # Credentials, browser state, and local automation artifacts.
 .env

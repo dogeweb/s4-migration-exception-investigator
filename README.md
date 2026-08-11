@@ -14,11 +14,11 @@ It deterministically reconciles migration records, quantifies affected business 
 
 | Overview: all waves | Overview: WAVE_03 |
 |---|---|
-| ![Overview with all waves selected](evidence/phase5-final-unfiltered-restored.png) | ![Overview filtered to WAVE_03](evidence/phase5-wave03-overview-validation.png) |
+| ![Overview with all waves selected](evidence/migration-overview-all-waves.png) | ![Overview filtered to WAVE_03](evidence/migration-overview-wave03.png) |
 
 | Exception Details | Process Copilot: evidence-grounded wave priority |
 |---|---|
-| ![Exception Details sorted by affected value](evidence/phase5-exception-details-legacy-removed-sorted.png) | ![Process Copilot prioritizing WAVE_03 from retrieved evidence](evidence/phase6-eval-case10-wave-priority.png) |
+| ![Exception Details sorted by affected value](evidence/exception-details-by-affected-value.png) | ![Process Copilot prioritizing WAVE_03 from retrieved evidence](evidence/process-copilot-investigation-priority.png) |
 
 ## Business problem
 

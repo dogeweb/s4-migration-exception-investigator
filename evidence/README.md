@@ -6,11 +6,11 @@ cookies, session data, browser profiles, or private URLs with embedded tokens.
 
 ## Public README screenshots
 
-- `phase5-final-unfiltered-restored.png` — Overview, all waves.
-- `phase5-wave03-overview-validation.png` — Overview filtered to WAVE_03.
-- `phase5-exception-details-legacy-removed-sorted.png` — Exception Details,
+- `migration-overview-all-waves.png` — Overview, all waves.
+- `migration-overview-wave03.png` — Overview filtered to WAVE_03.
+- `exception-details-by-affected-value.png` — Exception Details,
   descending affected-value sort.
-- `phase6-eval-case10-wave-priority.png` — Process Copilot response grounded in
+- `process-copilot-investigation-priority.png` — Process Copilot response grounded in
   retrieved wave-level evidence.
 
 These images show synthetic records and product UI only. They do not establish
