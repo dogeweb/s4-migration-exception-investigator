@@ -1,0 +1,183 @@
+{
+  "affected_value_by_severity": {
+    "CRITICAL": {
+      "affected_value_eur": "104401.29",
+      "count": 3
+    },
+    "HIGH": {
+      "affected_value_eur": "427957.89",
+      "count": 39
+    },
+    "MEDIUM": {
+      "affected_value_eur": "67018.61",
+      "count": 36
+    },
+    "NONE": {
+      "affected_value_eur": "0.00",
+      "count": 7122
+    }
+  },
+  "affected_value_by_status": {
+    "DUPLICATE_IN_S4": {
+      "affected_value_eur": "82805.27",
+      "count": 12
+    },
+    "MATCHED": {
+      "affected_value_eur": "0.00",
+      "count": 7122
+    },
+    "MISSING_IN_S4": {
+      "affected_value_eur": "212337.97",
+      "count": 24
+    },
+    "QUANTITY_MISMATCH": {
+      "affected_value_eur": "283922.10",
+      "count": 24
+    },
+    "VALUE_MISMATCH": {
+      "affected_value_eur": "20312.45",
+      "count": 18
+    }
+  },
+  "by_sales_org": {
+    "DE10": {
+      "affected_value_eur": "453127.16",
+      "critical_exceptions": 3,
+      "duplicate_in_s4": 2,
+      "exception_items": 41,
+      "matched_items": 1759,
+      "missing_in_s4": 11,
+      "quantity_mismatch": 24,
+      "reconciliation_rate": 0.977222,
+      "total_items": 1800,
+      "value_mismatch": 4
+    },
+    "ES10": {
+      "affected_value_eur": "43851.26",
+      "critical_exceptions": 0,
+      "duplicate_in_s4": 4,
+      "exception_items": 13,
+      "matched_items": 1787,
+      "missing_in_s4": 5,
+      "quantity_mismatch": 0,
+      "reconciliation_rate": 0.992778,
+      "total_items": 1800,
+      "value_mismatch": 4
+    },
+    "FR10": {
+      "affected_value_eur": "41886.92",
+      "critical_exceptions": 0,
+      "duplicate_in_s4": 1,
+      "exception_items": 10,
+      "matched_items": 1790,
+      "missing_in_s4": 3,
+      "quantity_mismatch": 0,
+      "reconciliation_rate": 0.994444,
+      "total_items": 1800,
+      "value_mismatch": 6
+    },
+    "IT10": {
+      "affected_value_eur": "60512.45",
+      "critical_exceptions": 0,
+      "duplicate_in_s4": 5,
+      "exception_items": 14,
+      "matched_items": 1786,
+      "missing_in_s4": 5,
+      "quantity_mismatch": 0,
+      "reconciliation_rate": 0.992222,
+      "total_items": 1800,
+      "value_mismatch": 4
+    }
+  },
+  "by_wave": {
+    "WAVE_01": {
+      "affected_value_eur": "96029.45",
+      "critical_exceptions": 0,
+      "duplicate_in_s4": 8,
+      "exception_items": 20,
+      "matched_items": 2380,
+      "missing_in_s4": 7,
+      "quantity_mismatch": 0,
+      "reconciliation_rate": 0.991667,
+      "total_items": 2400,
+      "value_mismatch": 5
+    },
+    "WAVE_02": {
+      "affected_value_eur": "50422.07",
+      "critical_exceptions": 0,
+      "duplicate_in_s4": 1,
+      "exception_items": 16,
+      "matched_items": 2384,
+      "missing_in_s4": 9,
+      "quantity_mismatch": 0,
+      "reconciliation_rate": 0.993333,
+      "total_items": 2400,
+      "value_mismatch": 6
+    },
+    "WAVE_03": {
+      "affected_value_eur": "452926.27",
+      "critical_exceptions": 3,
+      "duplicate_in_s4": 3,
+      "exception_items": 42,
+      "matched_items": 2358,
+      "missing_in_s4": 8,
+      "quantity_mismatch": 24,
+      "reconciliation_rate": 0.9825,
+      "total_items": 2400,
+      "value_mismatch": 7
+    }
+  },
+  "overall": {
+    "affected_value_eur": "599377.79",
+    "critical_exceptions": 3,
+    "duplicate_in_s4": 12,
+    "exception_items": 78,
+    "matched_items": 7122,
+    "missing_in_s4": 24,
+    "quantity_mismatch": 24,
+    "reconciliation_rate": 0.989167,
+    "total_items": 7200,
+    "value_mismatch": 18
+  },
+  "rules": {
+    "affected_value": {
+      "DUPLICATE_IN_S4": "sum of S4 NETWR beyond the first target row",
+      "MATCHED": "0.00",
+      "MISSING_IN_S4": "ECC item NETWR",
+      "QUANTITY_MISMATCH": "ABS(ECC qty - S4 qty) * (ECC NETWR / ECC qty), zero if ECC qty is zero",
+      "VALUE_MISMATCH": "ABS(ECC NETWR - S4 NETWR)"
+    },
+    "canonical_grain": "ECC VBELN + POSNR",
+    "classification_precedence": [
+      "DUPLICATE_IN_S4",
+      "MISSING_IN_S4",
+      "QUANTITY_MISMATCH",
+      "VALUE_MISMATCH",
+      "MATCHED"
+    ],
+    "severity_thresholds_eur": {
+      "critical_min_eur": "20000.00",
+      "high_min_eur": "5000.00",
+      "medium_min_eur": "0.01"
+    }
+  },
+  "status_counts": {
+    "DUPLICATE_IN_S4": 12,
+    "MATCHED": 7122,
+    "MISSING_IN_S4": 24,
+    "QUANTITY_MISMATCH": 24,
+    "VALUE_MISMATCH": 18
+  },
+  "wave_03_de10": {
+    "affected_value_eur": "402325.46",
+    "critical_exceptions": 3,
+    "duplicate_in_s4": 0,
+    "exception_items": 29,
+    "matched_items": 571,
+    "missing_in_s4": 4,
+    "quantity_mismatch": 24,
+    "reconciliation_rate": 0.951667,
+    "total_items": 600,
+    "value_mismatch": 1
+  }
+}

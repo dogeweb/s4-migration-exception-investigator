@@ -1,0 +1,35 @@
+# Local OpenCode orchestration
+AGENTS.md
+opencode.json
+opencode.jsonc
+.opencode/
+.local/
+
+# Supplied bootstrap instructions are retained locally only.
+bootstrap/
+
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local working screenshots and query exports kept outside public evidence.
+/*.png
+/preview_table_*.csv
+
+# Keep only the curated public product evidence in version control.
+evidence/*.png
+!evidence/phase5-final-unfiltered-restored.png
+!evidence/phase5-wave03-overview-validation.png
+!evidence/phase5-exception-details-legacy-removed-sorted.png
+!evidence/phase6-eval-case10-wave-priority.png
+
+# Credentials, browser state, and local automation artifacts.
+.env
+.env.*
+!.env.example
+playwright/.auth/
+playwright/.cache/
+.playwright/
+browser-profile/
+cookies.json
+storage-state.json

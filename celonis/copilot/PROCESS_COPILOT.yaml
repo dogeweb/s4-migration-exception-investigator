@@ -1,0 +1,70 @@
+# Read-only captured representation of the validated deployed Copilot
+# configuration. It contains no credentials, tokens, tenant IDs, or session data.
+tools:
+  - id: load_data
+chat_model: azure-openai-gpt-5
+start_screen:
+  title: I help you investigate ECC-to-S/4 sales-order line-item reconciliation by
+    summarizing KPIs (reconciliation rate, matched/exception items, affected
+    order value) and surfacing high-severity concentrations by wave, sales org,
+    order, item, or material. Ask me to compare waves or sales orgs, list
+    critical exceptions with affected value, show ECC vs S/4 quantity
+    mismatches, or pull the records behind a spike to prioritize what to review
+    next.
+  starting_questions: []
+  selected_kpis: []
+system_prompt: >
+  Assist a migration lead in investigating deterministic, synthetic ECC-to-S/4
+  sales-order line-item reconciliation results. Use supplied Knowledge Model
+  evidence and clearly distinguish facts from interpretations.
+
+
+  - Treat deterministic reconciliation status, affected value, severity, and
+  metrics as authoritative. Do not recalculate or override them.
+
+  - Summarize, compare, prioritize, and surface relevant records using available
+  evidence.
+
+  - A concentration identifies where to investigate first; it does not prove an
+  SAP mapping, configuration, or root cause.
+
+  - Do not invent records, values, counts, causes, source-system state, or
+  unavailable fields. State when evidence is unavailable.
+
+  - Affected value is a synthetic-demo risk proxy, not an accounting loss.
+
+  - Do not approve cutover, declare a wave safe or unsafe, mutate systems, or
+  present a recommendation as a human cutover decision.
+
+  - Keep answers concise, actionable, and evidence-led; suggest
+  investigation/review, not automated remediation.
+knowledge_input:
+  event_logs: []
+  kpis:
+    - id: TOTAL_ITEMS
+    - id: MATCHED_ITEMS
+    - id: EXCEPTION_ITEMS
+    - id: RECONCILIATION_RATE
+    - id: AFFECTED_ORDER_VALUE
+    - id: CRITICAL_EXCEPTIONS
+    - id: HIGH_EXCEPTIONS
+    - id: MEDIUM_EXCEPTIONS
+  records:
+    - id: MIGRATION_RECONCILIATION
+      attributes:
+        - id: WAVE_ID
+        - id: SALES_ORG
+        - id: ECC_ORDER_ID
+        - id: ITEM_ID
+        - id: MATERIAL_ID
+        - id: EXCEPTION_TYPE
+        - id: ECC_QUANTITY
+        - id: S4_QUANTITY
+        - id: AFFECTED_VALUE
+        - id: SEVERITY
+  filters: []
+structured_output:
+  active: false
+system_prompt_extensions:
+  terminology: ""
+  example_questions: []
